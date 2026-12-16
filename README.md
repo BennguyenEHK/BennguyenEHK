@@ -44,7 +44,6 @@ I'm a student at the **University of St. Thomas** who builds LLM apps that real 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="profile/stats.svg" alt="GitHub stats" height="165"/>
   <img src="profile/top-langs.svg" alt="Most used languages" height="165"/>
 </p>
 <p align="center">
