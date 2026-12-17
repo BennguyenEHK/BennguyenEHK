@@ -17,6 +17,7 @@ I'm a student at the **University of St. Thomas** who builds LLM apps that real 
 |---|---|---|---|
 | 🧠 | [**Cramrade**](https://github.com/BennguyenEHK/cramrade-showcase) | AI tutor + study planner that plans revision by exam date and quote-checks every AI question against your notes | 26 jailbreak attempts, answers withheld 92% · ~700 tests |
 | 📑 | [**QuoteFlow**](https://github.com/BennguyenEHK/quoteflow-showcase) | AI agents that turn an industrial RFQ into a full bid package (supplier search, compliance, pricing) | Next.js + Neon + Codex skills |
+| 🧭 | [**crewcast**](https://github.com/BennguyenEHK/crewcast) | Claude Code plugin that decides how AI coding work runs (solo or team, which skills and crew) with a local model, before any tokens are spent | TypeScript + MCP + Ollama |
 | 🎥 | [**FestiBooth**](https://github.com/BennguyenEHK/DatesIdeas) | Private P2P video room with shared-clock sync and hand/face gesture reactions | WebRTC + MediaPipe · 2,000+ tests |
 | ✋ | [**GestureControl**](https://github.com/BennguyenEHK/GestureControl) | Touchless keyboard and mouse from a webcam | Python + MediaPipe |
 | 🛡️ | **Campus AI** (St. Thomas) | Prerequisite-graph layer for the Arches AI tutor; red-teaming campus bots | 15 attacks, 0 broke |
