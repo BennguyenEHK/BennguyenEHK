@@ -15,17 +15,14 @@ I'm a student at the **University of St. Thomas** who builds LLM apps that real 
 
 | | Project | What it does | Proof |
 |---|---|---|---|
-| 🧠 | **Cramrade** | AI tutor + study planner that plans revision by exam date and quote-checks every AI question against your notes | 26 jailbreak attempts, answers withheld 92% · ~700 tests |
-| 📑 | **QuoteFlow** | AI agents that turn an industrial RFQ into a full bid package (supplier search, compliance, pricing) | Next.js + Neon + Codex skills |
+| 🧠 | [**Cramrade**](https://github.com/BennguyenEHK/cramrade-showcase) | AI tutor + study planner that plans revision by exam date and quote-checks every AI question against your notes | 26 jailbreak attempts, answers withheld 92% · ~700 tests |
+| 📑 | [**QuoteFlow**](https://github.com/BennguyenEHK/quoteflow-showcase) | AI agents that turn an industrial RFQ into a full bid package (supplier search, compliance, pricing) | Next.js + Neon + Codex skills |
 | 🎥 | [**FestiBooth**](https://github.com/BennguyenEHK/DatesIdeas) | Private P2P video room with shared-clock sync and hand/face gesture reactions | WebRTC + MediaPipe · 2,000+ tests |
 | ✋ | [**GestureControl**](https://github.com/BennguyenEHK/GestureControl) | Touchless keyboard and mouse from a webcam | Python + MediaPipe |
 | 🛡️ | **Campus AI** (St. Thomas) | Prerequisite-graph layer for the Arches AI tutor; red-teaming campus bots | 15 attacks, 0 broke |
 
-<details>
-<summary><b>🗺️ How Cramrade works (animated architecture)</b></summary>
-<br/>
-<img src="assets/cramrade-architecture.svg" alt="Cramrade architecture: Expo app, Supabase edge functions, PostgreSQL with row-level security, AI router to OpenAI, Gemini and Anthropic" width="100%"/>
-</details>
+
+*Click a project to see its animated architecture diagram.*
 
 ### 🛠️ Tech stack
 
